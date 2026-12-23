@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MovieFinder / Découvre ton prochain coup de film.</title>
+    <link rel="stylesheet" href="MovieFinder.css">
+</head>
+<body>
+<h1>🎬MovieFinder🎬</h1>
+<p>Trouve ton prochain film préféré avec MovieFinder !</p>
+
+<section class="choix">
+  <h2>Par genre</h2>
+  <select id="type">
+    <option value="movie">Films</option>
+    <option value="tv">Séries</option>
+  </select>
+  <select id="genre"></select>
+  <button id="btnGenre">Voir les meilleurs</button>
+</section>
+
+<section class="choix">
+  <h2>Par titre</h2>
+  <input type="text" id="titre" placeholder="Ex : Inception">
+  <button id="btnTitre">Rechercher</button>
+</section>
+
+<section id="resultats"></section>
+
+<footer>Données : TMDB. Disponibilité en streaming : JustWatch.</footer>
+
+<script src="MovieFinder.js"></script>
+</body>
+</html>

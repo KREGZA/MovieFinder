@@ -1,0 +1,61 @@
+body {
+  font-family: system-ui, sans-serif;
+  background: #0f172a;
+  color: #f1f5f9;
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+select, button {
+  font-size: 1rem;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: none;
+  margin: 6px;
+}
+
+button {
+  background: #38bdf8;
+  cursor: pointer;
+}
+
+input {
+  font-size: 1rem;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: none;
+  margin: 6px;
+}
+
+#resultats {
+  display: grid;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.carte {
+  display: flex;
+  gap: 14px;
+}
+
+.carte img {
+  width: 100px;
+  border-radius: 8px;
+  align-self: flex-start;
+}
+
+.note {
+  color: #facc15;
+  font-weight: bold;
+}
+
+.plateformes {
+  color: #38bdf8;
+}
+
+footer {
+  margin-top: 40px;
+  font-size: 0.8rem;
+  color: #94a3b8;
+}
