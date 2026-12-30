@@ -5,6 +5,7 @@ const AUTORISES = [
   /^\/genre\/(movie|tv)\/list$/,
   /^\/discover\/(movie|tv)$/,
   /^\/search\/multi$/,
+  /^\/trending\/all\/week$/,
   /^\/(movie|tv)\/\d+\/watch\/providers$/,
 ];
 
